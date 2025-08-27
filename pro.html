@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanStream Services</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .card:hover {
+      transform: scale(1.03);
+      transition: 0.3s ease-in-out;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    .footer-icons i {
+      font-size: 1.2rem;
+      margin-right: 10px;
+      color: #ccc;
+    }
+    .footer-icons i:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top p-3">
+    <div class="container-fluid">
+    <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-ev-front-fill" viewBox="0 0 16 16">
+  <path d="M2.52 3.515A2.5 2.5 0 0 1 4.82 2h6.362c1 0 1.904.596 2.298 1.515l.792 1.848c.075.175.21.319.38.404.5.25.855.715.965 1.262l.335 1.679q.05.242.049.49v.413c0 .814-.39 1.543-1 1.997V13.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1.338c-1.292.048-2.745.088-4 .088s-2.708-.04-4-.088V13.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-1.892c-.61-.454-1-1.183-1-1.997v-.413a2.5 2.5 0 0 1 .049-.49l.335-1.68c.11-.546.465-1.012.964-1.261a.8.8 0 0 0 .381-.404l.792-1.848Zm6.75.51a.186.186 0 0 0-.23.034L6.05 7.246a.188.188 0 0 0 .137.316h1.241l-.673 2.195a.19.19 0 0 0 .085.218c.075.043.17.03.23-.034l2.88-3.187a.188.188 0 0 0-.137-.316H8.572l.782-2.195a.19.19 0 0 0-.085-.218Z"/>
+</svg>
+      <a class="navbar-brand" href="#"> CleanStream Services</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link text-light" href="#AboutUs">About Us</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="#DrainCleaning">Drain Cleaning</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="#Contacts">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <div id="septicCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#septicCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#septicCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#septicCarousel" data-bs-slide-to="2"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="image/img4.jpg" class="d-block w-100" alt="Septic cleaning 1">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Reliable Septic Cleaning</h5>
+          <p>Fast & safe service for homes and businesses.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="image/img5.jpg" class="d-block w-100" alt="Emergency service">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>24/7 Emergency Service</h5>
+          <p>On-demand drivers, anytime you need.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="image/img6.jpg" class="d-block w-100" alt="Licensed professionals">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Licensed & Insured</h5>
+          <p>Trusted professionals with certified vehicles.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#septicCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#septicCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- About Us -->
+  <section id="AboutUs" class="py-5 bg-warning text-dark">
+    <div class="container text-center">
+      <h2>About Us</h2>
+      <p class="text-muted">Professional cleaning and septic services to keep your spaces safe, hygienic, and stress-free.</p>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm border-0 text-center">
+            <div class="card-body">
+              <i class="bi bi-droplet fs-1 text-primary"></i>
+              <h5 class="card-title">Septic Cleaning</h5>
+              <p class="card-text">Certified disposal and tank pumping.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm border-0 text-center">
+            <div class="card-body">
+              <i class="bi bi-tools fs-1 text-success"></i>
+              <h5 class="card-title">Maintenance</h5>
+              <p class="card-text">Preventive care for long-lasting systems.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm border-0 text-center">
+            <div class="card-body">
+              <i class="bi bi-headset fs-1 text-info"></i>
+              <h5 class="card-title">24/7 Support</h5>
+              <p class="card-text">Emergency response anytime, anywhere.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drain Cleaning -->
+  <section id="DrainCleaning" class="py-5 bg-info text-dark">
+    <div class="container text-center">
+      <h2>Drain Cleaning Services</h2>
+      <p class="text-muted">Eco-friendly solutions for homes, businesses, and industries.</p>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="image/drain1.jpg" class="card-img-top" alt="Kitchen drain">
+            <div class="card-body">
+              <h5 class="card-title">Kitchen Drain</h5>
+              <p class="card-text">Remove grease and food blockages.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="image/drain4.jpg" class="card-img-top" alt="Bathroom drain">
+            <div class="card-body">
+              <h5 class="card-title">Bathroom Drain</h5>
+              <p class="card-text">Clear hair and soap scum safely.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="image/drain5.jpeg" class="card-img-top" alt="Main sewer">
+            <div class="card-body">
+              <h5 class="card-title">Main Sewer Line</h5>
+              <p class="card-text">Jetting and CCTV inspection for clogs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <section id="Contacts" class="py-5 bg-success">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2>Contact Us</h2>
+      <p class="text-muted">Get in touch for bookings, support, or emergencies.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Contact Details -->
+      <div class="col-md-5">
+        <div class="card shadow-sm border-0 h-100">
+          <div class="card-body">
+            <h5 class="card-title">Reach Us</h5>
+            <p class="card-text text-muted mb-2">
+              📍 Office: Sameem Garden SundakaMuthur,kovai-641010<br>
+              📞 Phone: +91 94865 30637 , 96555 49397 <br>
+              📧 Email: Iḷavarasaṉ@cleanservices.com
+            </p>
+            <hr>
+            <h5 class="card-title">Business Hours</h5>
+            <p class="card-text text-muted">
+              Mon – Sun: 12:00 AM – 12:00 PM<br>
+              Emergency: 24/7 Support<br>
+              Tank Capacity: 8500
+            </p>
+          </div>
+        </div>
+      </div>
+        <!-- Google Map -->
+        <div class="col-md-6">
+          <div class="card shadow-sm border-0 h-100">
+            <div class="card-body p-0">
+              <!-- Embed Google Map Here -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.7785406458796!2d76.93480731480102!3d11.001811792153438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba857e72140ef4b%3A0x1b7bfaceb1a529df!2sSundakamuthur%2C%20Coimbatore%2C%20Tamil%20Nadu%20641010!5e0!3m2!1sen!2sin!4v1692700000000"
+                width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light pt-4 pb-3 mt-5">
+    <div class="container text-center">
+      <h5 class="mb-2">Septic Clean Services</h5>
+      <p>&copy; 2025 Septic Clean Services. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
